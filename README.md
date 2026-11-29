@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Sudhangsu 👋
 
-<!--
-**ANSHU213-SYS/ANSHU213-SYS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Web Developer | B.Tech ECE Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm learning web development and building practical projects using HTML, CSS, and JavaScript.
+
+## 🚀 What I'm Working On
+- Professional business websites
+- Restaurant website development
+- Personal portfolio development
+- Electronics and technology projects
+
+## 🛠️ Technologies
+- HTML
+- CSS
+- JavaScript
+- Python
+- Git & GitHub
+- VS Code
+
+## 🎯 My Goal
+To become a skilled developer and build useful digital products.
+
+## 📂 Featured Projects
+Coming soon!
+
+## 🤝 Connect With Me
+- GitHub: https://github.com/ANSHU213-SYS
+-
