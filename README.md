@@ -1,54 +1,124 @@
-<div align="center">
+SUDHANGSU
 
-# ANSHU | DEVELOPER
+Aspiring Software Developer | B.Tech Electronics and Communication Engineering Student
 
-### Building Digital Experiences That Matter
+Welcome to my GitHub profile!
 
-**Web Developer in Progress | B.Tech ECE Student | Tech Enthusiast**
+I am an Electronics and Communication Engineering student interested in software development, web technologies, programming, and electronics-based projects.
 
-[![GitHub](https://img.shields.io/badge/GitHub-ANSHU213--SYS-black?style=for-the-badge&logo=github)](https://github.com/ANSHU213-SYS)
-
-</div>
+I enjoy learning new technologies, developing practical applications, and improving my technical and problem-solving skills.
 
 ---
 
-## 👨‍💻 About Me
+ABOUT ME
 
-- 🎓 B.Tech Electronics and Communication Engineering student
-- 💻 Learning and building modern websites
-- 🚀 Developing business and restaurant websites
-- 🧠 Exploring Python and electronics projects
-- 🎯 Focused on becoming a professional developer
-
-## 🛠️ Tech Stack
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| Website Business | Business website development |
-| Restaurant Website | Restaurant website project |
-| Electronics Projects | Practical ECE projects |
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ANSHU213-SYS&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ANSHU213-SYS&layout=compact&theme=tokyonight)
+- Pursuing B.Tech in Electronics and Communication Engineering.
+- Interested in software and web development.
+- Learning Python and JavaScript.
+- Developing responsive websites.
+- Exploring electronics and embedded systems.
+- Interested in Artificial Intelligence and IoT.
+- Passionate about continuous learning and innovation.
 
 ---
 
-<div align="center">
+TECHNICAL SKILLS
 
-### Thanks for visiting my profile!
+Programming Languages
 
-**Learn • Build • Improve • Repeat**
+- Python
+- JavaScript
+- HTML
+- CSS
 
-</div>
+Tools and Platforms
+
+- Visual Studio Code
+- Git
+- GitHub
+- Wokwi
+
+Areas of Interest
+
+- Web Development
+- Software Development
+- Embedded Systems
+- Internet of Things
+- Artificial Intelligence
+
+---
+
+FEATURED PROJECTS
+
+WEB DEVELOPMENT
+
+1. Restaurant Website
+
+A responsive website project focused on restaurant information and user-friendly design.
+
+2. Business Website
+
+A website project focused on professional business presentation.
+
+ELECTRONICS AND IOT
+
+3. Smart Parking System
+
+An electronics project focused on smart parking automation.
+
+4. Automatic Night Lamp
+
+An automatic lighting project using an LDR sensor.
+
+5. Smart Distance Detector
+
+An electronics project focused on distance detection.
+
+6. Smart Street Light
+
+An automated street lighting project.
+
+---
+
+CURRENT LEARNING
+
+- Python Programming
+- JavaScript Development
+- Responsive Web Design
+- Software Development Fundamentals
+- Embedded Systems
+- Artificial Intelligence
+
+---
+
+PROFESSIONAL GOALS
+
+- Develop useful real-world applications.
+- Improve programming and problem-solving skills.
+- Build innovative engineering projects.
+- Gain practical development experience.
+- Contribute to collaborative projects.
+- Continuously improve technical knowledge.
+
+---
+
+CONNECT WITH ME
+
+GitHub Profile: https://github.com/ANSHU213-SYS
+
+---
+
+<p align="center">
+  <strong>SUDHANGSU</strong><br>
+  Learn | Build | Innovate | Improve
+</p><p align="center">
+  Thank you for visiting my profile!
+</p>
+
+
+
+
+
+
+
+
